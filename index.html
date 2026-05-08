@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maroc Éternel — Tourisme</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Feuille de style -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       BOUTON RETOUR EN HAUT
+  ══════════════════════════════════════ -->
+  <button id="btt" aria-label="Retour en haut">
+    <svg viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <!-- ══════════════════════════════════════
+       MENU MOBILE
+  ══════════════════════════════════════ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close">×</button>
+    <a href="#hero">Accueil</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#experiences">Expériences</a>
+    <a href="#tours">Circuits</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════ -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">Maroc<span>✦</span>Éternel</a>
+
+    <ul class="nav-links">
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#experiences">Expériences</a></li>
+      <li><a href="#gallery">Galerie</a></li>
+      <li><a href="#tours">Circuits</a></li>
+      <li><a href="#info">Informations</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="nav-cta">Réserver</a>
+
+    <div class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════
+       HERO
+  ══════════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-pattern"></div>
+    <div class="hero-arch"></div>
+    <div class="hero-arch hero-arch-2"></div>
+    <div class="hero-arch hero-arch-3"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Royaume du Maroc — Tourisme &amp; Voyages</p>
+      <h1 class="hero-title">L'Âme du<br><em>Maroc</em><br>Vous Attend</h1>
+      <div class="hero-divider"></div>
+      <p class="hero-sub">Des médinas millénaires aux dunes du Sahara, chaque recoin du Royaume révèle une beauté intemporelle. Laissez-vous envoûter.</p>
+      <div class="hero-btns">
+        <a href="#destinations" class="btn-primary">Explorer les Destinations</a>
+        <a href="#tours" class="btn-secondary">Voir les Circuits</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Défiler</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       STATISTIQUES
+  ══════════════════════════════════════ -->
+  <div class="stats-bar reveal">
+    <div class="stat-item">
+      <span class="stat-num">9</span>
+      <span class="stat-label">Sites UNESCO</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">4</span>
+      <span class="stat-label">Villes Impériales</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">3500</span>
+      <span class="stat-label">Ans d'Histoire</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">500km</span>
+      <span class="stat-label">Côte Atlantique</span>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       DESTINATIONS
+  ══════════════════════════════════════ -->
+  <section id="destinations">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="s-eyebrow">Nos Destinations</span>
+        <h2 class="s-title">Six Portes vers<br>l'Âme Marocaine</h2>
+        <p class="s-sub">Chaque ville, chaque vallée, chaque oasis porte en elle des siècles d'histoire et de culture à explorer.</p>
+      </div>
+
+      <div class="dest-grid reveal">
+
+        <div class="dest-card">
+          <span class="dest-number">01</span>
+          <p class="dest-tag">Ville Rouge • Imperial</p>
+          <h3 class="dest-name">Marrakech</h3>
+          <p class="dest-desc">La place Jemaa el-Fna, les souks labyrinthiques, le Jardin Majorelle — Marrakech est un festival permanent des sens et des couleurs.</p>
+          <button class="dest-link">Explorer la ville
+            <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+
+        <div class="dest-card">
+          <span class="dest-number">02</span>
+          <p class="dest-tag">Médina Médiévale • UNESCO</p>
+          <h3 class="dest-name">Fès el-Bali</h3>
+          <p class="dest-desc">La plus grande zone piétonnière urbaine du monde, un labyrinthe de ruelles où le temps s'est arrêté depuis le Moyen-Âge.</p>
+          <button class="dest-link">Explorer la ville
+            <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+
+        <div class="dest-card">
+          <span class="dest-number">03</span>
+          <p class="dest-tag">La Perle Bleue • Rif</p>
+          <h3 class="dest-name">Chefchaouen</h3>
+          <p class="dest-desc">Un village de montagne peint de mille nuances d'azur et d'indigo — une parenthèse onirique nichée dans le Rif marocain.</p>
+          <button class="dest-link">Explorer la ville
+            <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+
+        <div class="dest-card">
+          <span class="dest-number">04</span>
+          <p class="dest-tag">Désert de Sable • Aventure</p>
+          <h3 class="dest-name">Sahara — Merzouga</h3>
+          <p class="dest-desc">Les dunes dorées de l'Erg Chebbi s'élèvent à 150 mètres. Bivouac sous les étoiles, randonnée en chameau, silence absolu.</p>
+          <button class="dest-link">Explorer la région
+            <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+
+        <div class="dest-card">
+          <span class="dest-number">05</span>
+          <p class="dest-tag">Port Atlantique • Musique</p>
+          <h3 class="dest-name">Essaouira</h3>
+          <p class="dest-desc">Remparts blancs battus par le vent de l'Atlantique, bateaux bleus, galeries d'art et les sons envoûtants de la musique Gnawa.</p>
+          <button class="dest-link">Explorer la ville
+            <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+
+        <div class="dest-card">
+          <span class="dest-number">06</span>
+          <p class="dest-tag">Ksar Berbère • UNESCO</p>
+          <h3 class="dest-name">Aït Benhaddou</h3>
+          <p class="dest-desc">Tours de terre séchée dominant la vallée de l'Ounila — un ksar millénaire qui a servi de décor à d'innombrables productions cinématographiques.</p>
+          <button class="dest-link">Explorer le ksar
+            <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       EXPÉRIENCES
+  ══════════════════════════════════════ -->
+  <section id="experiences">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="s-eyebrow">Nos Expériences</span>
+        <h2 class="s-title">Vivez le Maroc<br>Autrement</h2>
+        <p class="s-sub">Bien au-delà des cartes postales — des rencontres authentiques et des moments qui marquent pour toujours.</p>
+      </div>
+
+      <div class="exp-grid reveal">
+
+        <div class="exp-card">
+          <div class="exp-icon">
+            <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <div>
+            <h3 class="exp-title">Riad &amp; Hammam Traditionnel</h3>
+            <p class="exp-text">Séjournez dans un riad historique au cœur des médinas. Laissez-vous choyer par les soins ancestraux du hammam marocain — savon beldi, gommage au kessa, argan pur.</p>
+          </div>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-icon">
+            <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          </div>
+          <div>
+            <h3 class="exp-title">Atelier Gastronomique</h3>
+            <p class="exp-text">Apprenez à préparer un couscous royal, un tajine d'agneau aux pruneaux ou des pastillas feuilletées aux mains d'une cheffe de famille berbère dans son foyer.</p>
+          </div>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <div>
+            <h3 class="exp-title">Nuit Berbère sous les Étoiles</h3>
+            <p class="exp-text">Un bivouac au milieu des dunes du Sahara — thé à la menthe au coucher du soleil, musique de guimbri au coin du feu, et un ciel étoilé sans pollution lumineuse.</p>
+          </div>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-icon">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <h3 class="exp-title">Randonnée dans le Haut Atlas</h3>
+            <p class="exp-text">Traversez les villages d'Imlil et gravissez le Jbel Toubkal (4167m) — le plus haut sommet d'Afrique du Nord — avec un guide certifié de montagne.</p>
+          </div>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <h3 class="exp-title">Artisanat &amp; Ateliers de Création</h3>
+            <p class="exp-text">Céramique de Safi, cuir de Fès, zellige de Meknès, tapis berbères de Taznakht — rencontrez les maâlems et créez votre propre pièce unique.</p>
+          </div>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-icon">
+            <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          </div>
+          <div>
+            <h3 class="exp-title">Circuit des Kasbahs du Sud</h3>
+            <p class="exp-text">La route des mille kasbahs — de Ouarzazate à Zagora à travers les gorges du Dadès et la vallée du Draa, une épopée de terre ocre et de palmeraies infinies.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       GALERIE
+  ══════════════════════════════════════ -->
+  <section id="gallery">
+    <div class="gallery-header section-inner reveal">
+      <span class="s-eyebrow">Galerie</span>
+      <h2 class="s-title">Le Maroc en Images</h2>
+      <p class="s-sub">Chaque regard sur le Royaume révèle une nouvelle palette — ocre, bleu, or et vert des palmeraies.</p>
+    </div>
+
+    <div class="gallery-grid reveal">
+
+      <div class="g-cell tall gc-1">
+        <div class="g-placeholder">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <span>Dunes du Sahara</span>
+        </div>
+        <div class="g-cell-inner"><span class="g-cell-label">Merzouga — Sahara</span></div>
+      </div>
+
+      <div class="g-cell gc-2">
+        <div class="g-placeholder">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <span>Médina de Fès</span>
+        </div>
+        <div class="g-cell-inner"><span class="g-cell-label">Fès el-Bali</span></div>
+      </div>
+
+      <div class="g-cell gc-3">
+        <div class="g-placeholder">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <span>Riad de Marrakech</span>
+        </div>
+        <div class="g-cell-inner"><span class="g-cell-label">Marrakech</span></div>
+      </div>
+
+      <div class="g-cell gc-4">
+        <div class="g-placeholder">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <span>Chefchaouen</span>
+        </div>
+        <div class="g-cell-inner"><span class="g-cell-label">La Perle Bleue</span></div>
+      </div>
+
+      <div class="g-cell gc-5">
+        <div class="g-placeholder">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <span>Haut Atlas</span>
+        </div>
+        <div class="g-cell-inner"><span class="g-cell-label">Jbel Toubkal</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       CIRCUITS / TOURS
+  ══════════════════════════════════════ -->
+  <section id="tours">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="s-eyebrow">Nos Circuits</span>
+        <h2 class="s-title">Choisissez Votre<br>Aventure</h2>
+        <p class="s-sub">Des circuits soigneusement conçus pour chaque type de voyageur — de l'aventurier au voyageur de luxe.</p>
+      </div>
+
+      <div class="tours-grid reveal">
+
+        <div class="tour-card">
+          <p class="tour-duration">7 Jours • 6 Nuits</p>
+          <h3 class="tour-name">Villes Impériales</h3>
+          <p class="tour-desc">Casablanca, Rabat, Meknès, Fès, Marrakech — un voyage au cœur du patrimoine royal et islamique du Maroc.</p>
+          <div class="tour-price">890€ <span>/ personne</span></div>
+          <ul class="tour-features">
+            <li>Hôtels 4 étoiles inclus</li>
+            <li>Guide francophone certifié</li>
+            <li>Transport privé air-conditionné</li>
+            <li>Dîners traditionnels inclus</li>
+            <li>Visites des monuments</li>
+          </ul>
+          <button class="btn-tour">Réserver ce Circuit</button>
+        </div>
+
+        <div class="tour-card featured">
+          <div class="tour-featured-badge">Le Plus Populaire</div>
+          <p class="tour-duration">10 Jours • 9 Nuits</p>
+          <h3 class="tour-name">Grand Tour Maroc</h3>
+          <p class="tour-desc">Le circuit complet — médinas, Atlas, Sahara, kasbahs et côte atlantique. Le Maroc dans toute sa splendeur.</p>
+          <div class="tour-price">1490€ <span>/ personne</span></div>
+          <ul class="tour-features">
+            <li>Riads de charme &amp; camp désert</li>
+            <li>Guide expert bilingue</li>
+            <li>Chameau au Sahara inclus</li>
+            <li>Tous repas inclus</li>
+            <li>Vol intérieur Marrakech inclus</li>
+            <li>Activités et excursions</li>
+          </ul>
+          <button class="btn-tour">Réserver ce Circuit</button>
+        </div>
+
+        <div class="tour-card">
+          <p class="tour-duration">5 Jours • 4 Nuits</p>
+          <h3 class="tour-name">Sahara &amp; Kasbahs</h3>
+          <p class="tour-desc">De Marrakech aux portes du désert — route des mille kasbahs, gorges du Dadès et nuit sous les étoiles à Merzouga.</p>
+          <div class="tour-price">690€ <span>/ personne</span></div>
+          <ul class="tour-features">
+            <li>Bivouac désert de luxe</li>
+            <li>Route des kasbahs</li>
+            <li>Coucher soleil sur les dunes</li>
+            <li>Petits-déjeuners inclus</li>
+            <li>4x4 dans le désert</li>
+          </ul>
+          <button class="btn-tour">Réserver ce Circuit</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       INFORMATIONS PRATIQUES
+  ══════════════════════════════════════ -->
+  <section id="info">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="s-eyebrow">Informations Pratiques</span>
+        <h2 class="s-title">Tout Savoir Avant<br>de Partir</h2>
+        <p class="s-sub">Préparez votre voyage sereinement avec toutes les informations essentielles.</p>
+      </div>
+
+      <div class="info-grid reveal">
+
+        <div class="info-card">
+          <p class="info-card-title">Visa &amp; Documents</p>
+          <div class="info-row"><span class="info-key">UE &amp; France</span><span class="info-val"><span class="badge">Sans Visa</span></span></div>
+          <div class="info-row"><span class="info-key">Passeport valide</span><span class="info-val">6 mois min.</span></div>
+          <div class="info-row"><span class="info-key">Durée de séjour</span><span class="info-val">90 jours max</span></div>
+          <div class="info-row"><span class="info-key">Assurance voyage</span><span class="info-val">Recommandée</span></div>
+          <div class="info-row"><span class="info-key">Vaccins requis</span><span class="info-val">Aucun obligatoire</span></div>
+        </div>
+
+        <div class="info-card">
+          <p class="info-card-title">Météo &amp; Saisons</p>
+          <div class="info-row"><span class="info-key">Printemps (Mars–Mai)</span><span class="info-val"><span class="badge">Idéal</span></span></div>
+          <div class="info-row"><span class="info-key">Été (Juin–Août)</span><span class="info-val">Chaud — 35°C+</span></div>
+          <div class="info-row"><span class="info-key">Automne (Sep–Nov)</span><span class="info-val"><span class="badge">Idéal</span></span></div>
+          <div class="info-row"><span class="info-key">Hiver (Déc–Fév)</span><span class="info-val">Doux — 18°C</span></div>
+          <div class="info-row"><span class="info-key">Sahara la nuit</span><span class="info-val">Peut descendre à 5°C</span></div>
+        </div>
+
+        <div class="info-card">
+          <p class="info-card-title">Budget &amp; Monnaie</p>
+          <div class="info-row"><span class="info-key">Monnaie</span><span class="info-val">Dirham (MAD)</span></div>
+          <div class="info-row"><span class="info-key">1€ ≈</span><span class="info-val">11 MAD</span></div>
+          <div class="info-row"><span class="info-key">Repas restaurant</span><span class="info-val">5–20€</span></div>
+          <div class="info-row"><span class="info-key">Taxi ville</span><span class="info-val">1–5€</span></div>
+          <div class="info-row"><span class="info-key">Chambre riad</span><span class="info-val">40–150€/nuit</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       CITATION
+  ══════════════════════════════════════ -->
+  <div id="quote">
+    <div class="quote-bg-mark">"</div>
+    <p class="quote-text">"Le Maroc n'est pas une destination — c'est une initiation à une autre façon de percevoir le monde, le temps, et la beauté."</p>
+    <div class="quote-rule"></div>
+    <p class="quote-author">Un voyageur du XIXe siècle</p>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       CONTACT
+  ══════════════════════════════════════ -->
+  <section id="contact">
+    <div class="contact-inner">
+
+      <!-- Infos de contact -->
+      <div class="reveal">
+        <span class="s-eyebrow">Planifiez Votre Voyage</span>
+        <h2 class="s-title">Contactez<br>Nos Experts</h2>
+        <p class="s-sub">Notre équipe de spécialistes vous concocte un voyage sur-mesure selon vos envies, votre budget et vos dates.</p>
+
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="c-icon">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.25 1.19 2 2 0 012.22 1h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.91 8.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <p class="c-label">Téléphone</p>
+              <p class="c-value">+212 5 22 00 00 00<br>Lun–Sam : 9h–19h (GMT+1)</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="c-icon">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <p class="c-label">Email</p>
+              <p class="c-value">contact@maroc-eternel.ma<br>Réponse sous 24h</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="c-icon">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <p class="c-label">Adresse</p>
+              <p class="c-value">12, Boulevard Mohammed V<br>Casablanca 20000, Maroc</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulaire -->
+      <div class="contact-form-area reveal">
+        <h3 class="form-title">Demande de Devis</h3>
+        <p class="form-sub">Remplissez ce formulaire et un expert vous contacte dans les 24h pour construire votre voyage idéal.</p>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="prenom">Prénom</label>
+            <input type="text" id="prenom" data-field="prenom" placeholder="Ahmed">
+          </div>
+          <div class="form-group">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" placeholder="El Idrissi">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" data-field="email" placeholder="ahmed@email.com">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="destination">Destination</label>
+            <select id="destination">
+              <option>Marrakech</option>
+              <option>Fès el-Bali</option>
+              <option>Chefchaouen</option>
+              <option>Sahara — Merzouga</option>
+              <option>Essaouira</option>
+              <option>Grand Tour Maroc</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="personnes">Nombre de personnes</label>
+            <select id="personnes">
+              <option>1 personne</option>
+              <option>2 personnes</option>
+              <option>3–5 personnes</option>
+              <option>Groupe (6+)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message &amp; Dates souhaitées</label>
+          <textarea id="message" placeholder="Dites-nous vos souhaits, dates de voyage et toute information utile..."></textarea>
+        </div>
+
+        <button class="btn-primary btn-submit">Envoyer ma Demande →</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo" style="font-size:1.75rem">Maroc<span>✦</span>Éternel</a>
+          <p>Votre agence de voyages spécialisée dans le tourisme marocain depuis 2005. Nous créons des voyages sur-mesure qui touchent l'âme du Royaume.</p>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Destinations</p>
+          <ul class="footer-links">
+            <li><a href="#destinations">Marrakech</a></li>
+            <li><a href="#destinations">Fès</a></li>
+            <li><a href="#destinations">Chefchaouen</a></li>
+            <li><a href="#destinations">Sahara</a></li>
+            <li><a href="#destinations">Essaouira</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Circuits</p>
+          <ul class="footer-links">
+            <li><a href="#tours">Villes Impériales</a></li>
+            <li><a href="#tours">Grand Tour Maroc</a></li>
+            <li><a href="#tours">Sahara &amp; Kasbahs</a></li>
+            <li><a href="#tours">Sur Mesure</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Infos</p>
+          <ul class="footer-links">
+            <li><a href="#info">Visa &amp; Documents</a></li>
+            <li><a href="#info">Météo &amp; Saisons</a></li>
+            <li><a href="#info">Budget</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#contact">Devis Gratuit</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Maroc Éternel — Tous droits réservés — Casablanca, Maroc</p>
+        <div class="footer-socials">
+          <button class="social-btn" title="Instagram" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </button>
+          <button class="social-btn" title="Facebook" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </button>
+          <button class="social-btn" title="TikTok" aria-label="TikTok">
+            <svg viewBox="0 0 24 24"><path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/></svg>
+          </button>
+          <button class="social-btn" title="WhatsApp" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script JavaScript -->
+  <script src="main.js"></script>
+
+</body>
+</html>
